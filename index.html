@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="robots" content="noindex, nofollow" />
+<title>En Pointe Consulting — Strategic &amp; Financial Consulting for Nonprofits | Denise DeMaio · New Jersey</title>
+<meta name="description" content="En Pointe Consulting — strategic planning and financial management consulting for nonprofits, led by Denise DeMaio. 20 years of experience, CNAP certified, NYU Wagner MPA. Serving mission-driven organizations in New Jersey and beyond." />
+<meta name="theme-color" content="#2b2f63" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --indigo:#2b2f63; --indigo2:#3a3f7d; --ink:#1d2048; --deep:#171a3a;
+    --gold:#b89968; --gold-d:#8f7442; --gold-lt:#d6bb8c; --blush:#c98b86;
+    --ivory:#f6f3ec; --ivory2:#ece6d8; --paper:#fdfbf6; --haze:#e6e5f0;
+    --body:#3f4152; --muted:#6d6f84; --line:#e0dbcc; --line2:#eae4d6;
+    --rad:8px; --rad-lg:20px; --max:1150px; --shadow:0 34px 70px -42px rgba(29,32,72,.4); --ease:cubic-bezier(.2,.8,.2,1);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  body{background:var(--ivory);color:var(--body);font-family:"Inter",system-ui,sans-serif;line-height:1.72;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  h1,h2,h3,h4{font-family:"Instrument Serif",serif;font-weight:400;line-height:1.08;color:var(--ink)}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 clamp(22px,5vw,46px)}
+  .kicker{font-family:"Inter";font-weight:600;font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold-d)}
+  .btn{display:inline-flex;align-items:center;gap:.6em;font-family:"Inter";font-weight:600;font-size:.9rem;padding:.95em 1.9em;border-radius:4px;cursor:pointer;border:1px solid transparent;transition:transform .3s var(--ease),background .3s,color .3s,border-color .3s}
+  .btn-indigo{background:var(--indigo);color:var(--ivory)}.btn-indigo:hover{background:var(--deep);transform:translateY(-3px)}
+  .btn-gold{background:var(--gold-d);color:#fff}.btn-gold:hover{background:#73592f;transform:translateY(-3px)}
+  .btn-line{background:transparent;color:var(--indigo);border-color:var(--line)}.btn-line:hover{border-color:var(--gold);color:var(--gold-d);transform:translateY(-3px)}
+  .btn-ghost{background:transparent;color:var(--ivory);border-color:rgba(246,243,236,.4)}.btn-ghost:hover{background:rgba(246,243,236,.1);transform:translateY(-3px)}
+
+  .brand{display:flex;align-items:center;gap:.75rem}
+  .brand .m{width:44px;height:44px;flex:none}
+  .brand .t b{font-family:"Instrument Serif";font-weight:400;font-size:1.25rem;display:block;line-height:1;color:var(--ink)}
+  .brand .t span{font-size:.56rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+  header.nav{position:sticky;top:0;z-index:60;background:rgba(246,243,236,.82);backdrop-filter:blur(14px);border-bottom:1px solid transparent;transition:.4s}
+  header.nav.scrolled{border-color:var(--line);background:rgba(253,251,246,.97)}
+  .nav-in{display:flex;align-items:center;justify-content:space-between;height:84px}
+  nav.links{display:flex;gap:2rem;align-items:center}
+  nav.links a{font-size:.88rem;color:var(--body);font-weight:500;transition:color .2s}
+  nav.links a:hover{color:var(--gold-d)}
+  .burger{display:none;background:none;border:1px solid var(--line);border-radius:6px;width:46px;height:46px;cursor:pointer;color:var(--ink);align-items:center;justify-content:center}
+  @media(max-width:980px){nav.links{display:none}.nav>.wrap>.btn{display:none}.burger{display:flex}}
+
+  /* hero */
+  .hero{position:relative;overflow:hidden;background:linear-gradient(180deg,var(--paper),var(--ivory))}
+  .hero::after{content:"";position:absolute;inset:0;background-image:radial-gradient(circle at 80% 15%,rgba(184,153,104,.12),transparent 46%);pointer-events:none}
+  .hero-in{display:grid;grid-template-columns:1.12fr .88fr;gap:clamp(2rem,5vw,4.2rem);align-items:center;padding:clamp(56px,8vw,114px) 0;position:relative;z-index:1}
+  @media(max-width:920px){.hero-in{grid-template-columns:1fr;gap:2.6rem}}
+  .hero .eyebrow{font-family:"Inter";font-weight:600;font-size:.74rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-d);margin-bottom:1.1rem;display:block}
+  .hero h1{font-size:clamp(2.9rem,6.4vw,5.2rem);font-weight:400;margin-bottom:1.3rem;letter-spacing:-.01em}
+  .hero h1 em{font-style:italic;color:var(--indigo2)}
+  .hero p.lead{font-size:clamp(1.1rem,2vw,1.28rem);color:var(--body);max-width:48ch;margin-bottom:2.1rem}
+  .hero-cta{display:flex;gap:1rem;flex-wrap:wrap}
+  .hero-panel{background:var(--indigo);color:var(--ivory);border-radius:var(--rad-lg);padding:2.3rem;box-shadow:var(--shadow);position:relative;overflow:hidden}
+  .hero-panel::before{content:"";position:absolute;width:260px;height:260px;border-radius:50%;background:var(--gold);opacity:.16;filter:blur(44px);bottom:-80px;right:-70px}
+  .hero-panel>*{position:relative;z-index:1}
+  .hero-panel .lead-in{font-family:"Instrument Serif";font-style:italic;font-size:1.5rem;color:#fff;margin-bottom:1.6rem;line-height:1.3}
+  .hero-panel .metrics{display:grep;display:grid;grid-template-columns:1fr 1fr;gap:1.3rem;border-top:1px solid rgba(214,187,140,.26);padding-top:1.5rem}
+  .hero-panel .metric b{font-family:"Instrument Serif";font-size:2.1rem;color:#fff;display:block;line-height:1}
+  .hero-panel .metric span{font-size:.78rem;color:var(--gold-lt);letter-spacing:.04em}
+
+  /* dual pillar */
+  .pillars{background:var(--indigo);color:var(--ivory);position:relative;overflow:hidden}
+  .pillars::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.03) 1px,transparent 1px);background-size:100% 40px}
+  .pillars-head{text-align:center;max-width:640px;margin:0 auto;position:relative;z-index:1}
+  .pillars .kicker{color:var(--gold-lt)}
+  .pillars-head h2{color:#fff;font-size:clamp(2.2rem,4.8vw,3.4rem);margin:.5rem 0}
+  .pillars-head p{color:rgba(246,243,236,.82)}
+  .pgrid{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem;margin-top:2.8rem;position:relative;z-index:1}
+  @media(max-width:760px){.pgrid{grid-template-columns:1fr}}
+  .pillar{background:rgba(255,255,255,.05);border:1px solid rgba(214,187,140,.24);border-radius:var(--rad-lg);padding:2.4rem}
+  .pillar .ic{width:56px;height:56px;border-radius:14px;background:rgba(214,187,140,.14);color:var(--gold-lt);display:flex;align-items:center;justify-content:center;margin-bottom:1.2rem}
+  .pillar h3{color:#fff;font-size:1.9rem;margin-bottom:.5rem}
+  .pillar p{color:rgba(246,243,236,.82);font-size:.96rem;margin-bottom:1.1rem}
+  .pillar ul{list-style:none;display:flex;flex-direction:column;gap:.6rem}
+  .pillar li{display:flex;gap:.6rem;align-items:flex-start;font-size:.92rem;color:rgba(246,243,236,.86)}
+  .pillar li svg{color:var(--gold-lt);flex:none;margin-top:3px}
+
+  section{padding:clamp(66px,9vw,120px) 0}
+  .sec-head{max-width:640px}.sec-head.center{margin:0 auto;text-align:center}
+  .sec-head h2{font-size:clamp(2.2rem,5vw,3.6rem);margin:.5rem 0 1rem}
+  .sec-head p{color:var(--muted);font-size:1.05rem}
+
+  /* services list */
+  .svc-list{margin-top:2.6rem;border-top:1px solid var(--line)}
+  .svc{display:grid;grid-template-columns:auto 1fr;gap:clamp(1.2rem,3vw,2.4rem);align-items:baseline;padding:clamp(1.6rem,3vw,2.2rem) 0;border-bottom:1px solid var(--line);transition:background .3s,padding-left .3s}
+  .svc:hover{background:var(--paper);padding-left:1rem}
+  .svc .num{font-family:"Instrument Serif";font-size:1.5rem;color:var(--gold-d)}
+  .svc h3{font-size:1.7rem;margin-bottom:.3rem}
+  .svc p{color:var(--muted);font-size:.96rem;max-width:64ch}
+
+  /* about */
+  .about{background:var(--paper);border-top:1px solid var(--line2);border-bottom:1px solid var(--line2)}
+  .about-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(2rem,5vw,4.5rem);align-items:center}
+  @media(max-width:860px){.about-grid{grid-template-columns:1fr}}
+  .portrait{position:relative;border-radius:var(--rad-lg);overflow:hidden;aspect-ratio:4/5;background:linear-gradient(160deg,var(--indigo2),var(--deep));display:flex;align-items:flex-end;padding:2rem;box-shadow:var(--shadow)}
+  .portrait .monogram{position:absolute;top:44%;left:50%;transform:translate(-50%,-50%);font-family:"Instrument Serif";font-style:italic;font-size:clamp(4.5rem,12vw,7.5rem);color:rgba(214,187,140,.32)}
+  .portrait .cap{position:relative;z-index:1}
+  .portrait .cap b{font-family:"Instrument Serif";font-size:1.4rem;color:#fff;display:block}.portrait .cap span{color:var(--gold-lt);font-size:.88rem}
+  .about-copy h2{font-size:clamp(2.2rem,4.6vw,3.3rem);margin:.5rem 0 1.1rem}
+  .about-copy p{color:var(--body);margin-bottom:1rem}
+  .badges{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1.4rem}
+  .badges span{background:var(--haze);border:1px solid #d7d5e6;border-radius:6px;padding:.45em 1em;font-size:.86rem;font-weight:500;color:var(--indigo)}
+  .team{display:flex;gap:1rem;flex-wrap:wrap;margin-top:1.8rem}
+  .tmember{display:flex;align-items:center;gap:.9rem}
+  .tmember .av{width:46px;height:46px;border-radius:50%;background:var(--indigo);color:var(--gold-lt);display:flex;align-items:center;justify-content:center;font-family:"Instrument Serif";font-size:1.1rem;flex:none}
+  .tmember .av.a2{background:var(--gold-d);color:#fff}
+  .tmember b{font-weight:600;font-size:.92rem;color:var(--ink);display:block}.tmember span{color:var(--muted);font-size:.8rem}
+
+  /* contact */
+  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,4rem)}
+  @media(max-width:860px){.contact-grid{grid-template-columns:1fr}}
+  .contact-copy h2{font-size:clamp(2.2rem,4.6vw,3.3rem);margin:.5rem 0 1.1rem}
+  .contact-copy p{color:var(--body);margin-bottom:1.4rem}
+  .cinfo{list-style:none;margin-top:1.4rem}
+  .cinfo li{display:flex;gap:1rem;align-items:flex-start;padding:1rem 0;border-top:1px solid var(--line)}
+  .cinfo li svg{color:var(--gold-d);flex:none;margin-top:3px}
+  .cinfo b{display:block;font-weight:600;font-size:.95rem;color:var(--ink)}.cinfo span{color:var(--muted);font-size:.92rem}
+  .book-card{background:var(--paper);border:1px solid var(--line);border-radius:var(--rad-lg);padding:clamp(1.8rem,4vw,2.6rem);box-shadow:var(--shadow)}
+  .fld{margin-bottom:1.1rem}
+  .fld label{display:block;font-size:.74rem;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);margin-bottom:.45rem;font-weight:600}
+  .fld input,.fld select,.fld textarea{width:100%;background:var(--ivory);border:1px solid var(--line);border-radius:5px;padding:.9rem 1rem;color:var(--ink);font-family:"Inter";font-size:.98rem;transition:border-color .2s,box-shadow .2s}
+  .fld input:focus,.fld select:focus,.fld textarea:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 3px rgba(184,153,104,.16)}
+  .row2{display:grid;grid-template-columns:1fr 1fr;gap:1rem}@media(max-width:520px){.row2{grid-template-columns:1fr}}
+  .formnote{display:none;background:var(--haze);border:1px solid var(--indigo2);border-radius:6px;padding:1rem;color:var(--indigo);font-size:.92rem;margin-bottom:1rem}
+  .formnote.on{display:block}
+  .book-card .btn{width:100%;justify-content:center}
+  .demo-note{font-size:.78rem;color:var(--muted);text-align:center;margin-top:.9rem}
+
+  footer{background:var(--deep);color:rgba(246,243,236,.68);padding:3.4rem 0 2rem}
+  .f-top{display:flex;justify-content:space-between;gap:2rem;flex-wrap:wrap;margin-bottom:2rem}
+  .f-top .brand .t b{color:#fff}.f-top p{max-width:36ch;margin-top:.9rem;font-size:.9rem}
+  .f-cols{display:flex;gap:3rem;flex-wrap:wrap}
+  .f-col h5{font-size:.72rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-lt);margin-bottom:.9rem}
+  .f-col a,.f-col span{display:block;color:rgba(246,243,236,.68);font-size:.9rem;margin-bottom:.5rem}.f-col a:hover{color:#fff}
+  .f-bottom{border-top:1px solid rgba(246,243,236,.14);padding-top:1.5rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem}
+  .disclaimer{font-size:.76rem;color:rgba(246,243,236,.6);margin-top:1rem;max-width:74ch;line-height:1.5}
+
+  .reveal{opacity:0;transform:translateY(28px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+  .reveal.in{opacity:1;transform:none}.no-js .reveal{opacity:1;transform:none}
+  .load{opacity:0;transform:translateY(22px);animation:rise .9s var(--ease) forwards}
+  .load.d1{animation-delay:.08s}.load.d2{animation-delay:.2s}.load.d3{animation-delay:.32s}.load.d4{animation-delay:.44s}
+  @keyframes rise{to{opacity:1;transform:none}}
+  @media (prefers-reduced-motion:reduce){.reveal,.load{opacity:1;transform:none;animation:none}}
+  .msheet{position:fixed;inset:0;z-index:70;background:var(--ivory);display:none;flex-direction:column;padding:2rem clamp(22px,6vw,44px)}
+  .msheet.on{display:flex}.msheet .mtop{display:flex;justify-content:space-between;align-items:center;height:56px}
+  .msheet nav{display:flex;flex-direction:column;gap:.2rem;margin-top:2rem}
+  .msheet nav a{font-family:"Instrument Serif";font-size:2rem;padding:.6rem 0;border-bottom:1px solid var(--line2);color:var(--ink)}
+  .mclose{background:none;border:1px solid var(--line);border-radius:6px;width:46px;height:46px;color:var(--ink);cursor:pointer}
+</style>
+</head>
+<body>
+<script>document.documentElement.classList.remove('no-js');</script>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-in">
+    <a href="#top" class="brand" aria-label="En Pointe Consulting — home">
+      <svg class="m" viewBox="0 0 48 48" fill="none"><rect width="48" height="48" rx="8" fill="#2b2f63"/><path d="M24 12l5 9-5 5-5-5 5-9z" fill="#d6bb8c"/><path d="M24 26v9M18 35h12" stroke="#d6bb8c" stroke-width="2" stroke-linecap="round"/></svg>
+      <span class="t"><b>En Pointe</b><span>Consulting</span></span>
+    </a>
+    <nav class="links">
+      <a href="#pillars">What We Do</a>
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a href="#contact" class="btn btn-indigo">Start a Conversation</a>
+    <button class="burger" id="burger" aria-label="Open menu"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+  </div>
+</header>
+
+<div class="msheet" id="msheet">
+  <div class="mtop"><span class="brand"><span class="t"><b>En Pointe</b></span></span><button class="mclose" id="mclose" aria-label="Close">✕</button></div>
+  <nav><a href="#pillars" class="mlink">What We Do</a><a href="#services" class="mlink">Services</a><a href="#about" class="mlink">About</a><a href="#contact" class="mlink">Contact</a></nav>
+</div>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-in">
+      <div>
+        <span class="eyebrow load d1">Strategic &amp; Financial Consulting for Nonprofits</span>
+        <h1 class="load d2">Mission, meet <em>strategy</em>.</h1>
+        <p class="lead load d3">En Pointe Consulting helps nonprofits strengthen the two things that sustain great missions: a clear strategic direction and sound financial footing. Precise, practical guidance from a seasoned advisor.</p>
+        <div class="hero-cta load d4">
+          <a href="#contact" class="btn btn-indigo">Start a Conversation</a>
+          <a href="#pillars" class="btn btn-line">What We Do</a>
+        </div>
+      </div>
+      <aside class="hero-panel load d3">
+        <p class="lead-in">"Strong organizations are built on clear strategy and disciplined finances — in balance."</p>
+        <div class="metrics">
+          <div class="metric"><b>20</b><span>Years of experience</span></div>
+          <div class="metric"><b>CNAP</b><span>Certified Nonprofit Accounting Professional</span></div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- PILLARS -->
+  <section class="pillars" id="pillars" style="scroll-margin-top:90px">
+    <div class="wrap">
+      <div class="pillars-head reveal">
+        <span class="kicker">Our focus</span>
+        <h2>Two pillars. One stronger organization.</h2>
+        <p>Great nonprofits need both vision and discipline. En Pointe brings expertise across both.</p>
+      </div>
+      <div class="pgrid">
+        <div class="pillar reveal">
+          <div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg></div>
+          <h3>Strategy</h3>
+          <p>Clarity of direction — knowing where you're headed and how you'll get there.</p>
+          <ul>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> Strategic &amp; business planning</li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> Organizational assessment</li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> Board governance &amp; development</li>
+          </ul>
+        </div>
+        <div class="pillar reveal">
+          <div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/><path d="M7 15l3-4 3 2 5-7"/><path d="M19 6h-3M19 6v3"/></svg></div>
+          <h3>Finance</h3>
+          <p>Discipline that sustains — budgets, reporting and controls you can trust.</p>
+          <ul>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> Financial management &amp; analysis</li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> Budgeting &amp; forecasting</li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> Systems, controls &amp; reporting</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker">Services</span>
+        <h2>Guidance tailored to your mission.</h2>
+        <p>Engagements shaped around where your organization is today — and where it's going.</p>
+      </div>
+      <div class="svc-list">
+        <div class="svc reveal"><span class="num">01</span><div><h3>Strategic Planning</h3><p>Facilitated planning that aligns board, staff and stakeholders around a clear, actionable direction.</p></div></div>
+        <div class="svc reveal"><span class="num">02</span><div><h3>Financial Management &amp; Analysis</h3><p>Budgets, forecasts, dashboards and financial reviews that give leaders the picture they need to decide well.</p></div></div>
+        <div class="svc reveal"><span class="num">03</span><div><h3>Organizational Assessment</h3><p>An honest, structured look at strengths, gaps and opportunities — with a roadmap for what's next.</p></div></div>
+        <div class="svc reveal"><span class="num">04</span><div><h3>Board &amp; Governance Support</h3><p>Helping boards govern with confidence, clarity and the right information at the right time.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="about">
+    <div class="wrap about-grid">
+      <div class="portrait reveal">
+        <span class="monogram">DD</span>
+        <div class="cap"><b>Denise DeMaio</b><span>Founder &amp; Principal Consultant</span></div>
+      </div>
+      <div class="about-copy reveal">
+        <span class="kicker">About En Pointe</span>
+        <h2>Precision, in service of mission.</h2>
+        <p>En Pointe Consulting was founded by Denise DeMaio to give nonprofits access to the kind of strategic and financial expertise that too often sits out of reach. With 20 years of experience, a Master of Public Administration from NYU's Wagner School and credentials as a Certified Nonprofit Accounting Professional, she brings both rigor and heart to her work.</p>
+        <p>A focused two-consultant practice means every client receives senior-level attention — and advice grounded in how nonprofits really operate.</p>
+        <div class="badges"><span>20 years' experience</span><span>NYU Wagner · MPA</span><span>CNAP Certified</span></div>
+        <div class="team">
+          <div class="tmember"><span class="av">DD</span><div><b>Denise DeMaio</b><span>Founder &amp; Principal · MPA, CNAP</span></div></div>
+          <div class="tmember"><span class="av a2">EP</span><div><b>Consulting Associate</b><span>Strategy &amp; financial analysis</span></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="wrap contact-grid">
+      <div class="contact-copy reveal">
+        <span class="kicker">Let's talk</span>
+        <h2>Bring your mission into balance.</h2>
+        <p>Tell us a little about your organization and what you're working toward — we'll follow up to set up a conversation.</p>
+        <ul class="cinfo">
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg><div><b>Port Monmouth, New Jersey</b><span>Serving nonprofits across New Jersey &amp; the region</span></div></li>
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v16H4z"/><path d="M22 6l-10 7L2 6"/></svg><div><b>Free introductory call</b><span>Send the form and we'll be in touch to find a time.</span></div></li>
+        </ul>
+      </div>
+      <form class="book-card reveal" id="bkform" novalidate>
+        <div class="formnote" id="formnote">Thank you — your message has been noted in this preview. To go live, connect this form to email.</div>
+        <div class="row2"><div class="fld"><label for="n">Your name</label><input id="n" type="text" required placeholder="Your name"></div><div class="fld"><label for="o">Organization</label><input id="o" type="text" placeholder="Your nonprofit"></div></div>
+        <div class="fld"><label for="e">Email</label><input id="e" type="email" required placeholder="you@organization.org"></div>
+        <div class="fld"><label for="s">How can we help?</label><select id="s"><option>Strategic planning</option><option>Financial management &amp; analysis</option><option>Organizational assessment</option><option>Board &amp; governance support</option><option>Not sure yet</option></select></div>
+        <div class="fld"><label for="m">Tell us about your goals</label><textarea id="m" rows="3" placeholder="What would you like to accomplish?"></textarea></div>
+        <button type="submit" class="btn btn-indigo">Start a Conversation</button>
+        <p class="demo-note">This is a website preview — the form does not send messages yet.</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="f-top">
+      <div>
+        <span class="brand"><svg class="m" viewBox="0 0 48 48" fill="none" style="width:40px;height:40px"><rect width="48" height="48" rx="8" fill="#171a3a"/><path d="M24 12l5 9-5 5-5-5 5-9z" fill="#d6bb8c"/><path d="M24 26v9M18 35h12" stroke="#d6bb8c" stroke-width="2" stroke-linecap="round"/></svg><span class="t"><b>En Pointe Consulting</b><span style="color:var(--gold-lt)">Denise DeMaio</span></span></span>
+        <p>Strategic and financial consulting for mission-driven nonprofits.</p>
+      </div>
+      <div class="f-cols">
+        <div class="f-col"><h5>Services</h5><a href="#services">Strategic planning</a><a href="#services">Financial management</a><a href="#services">Organizational assessment</a><a href="#services">Board support</a></div>
+        <div class="f-col"><h5>Firm</h5><a href="#pillars">What we do</a><a href="#about">About</a><a href="#contact">Contact</a></div>
+        <div class="f-col"><h5>Based in</h5><span>Port Monmouth, NJ</span><span>Serving New Jersey</span><span>Remote-friendly</span></div>
+      </div>
+    </div>
+    <div class="f-bottom">
+      <span>© <span id="yr"></span> En Pointe Consulting. All rights reserved.</span>
+      <span>Led by Denise DeMaio · NYU Wagner MPA · CNAP</span>
+    </div>
+    <p class="disclaimer">Independent website redesign proposal prepared by Ahsan Saleem. Not affiliated with, endorsed by, or the official website of En Pointe Consulting. Shown for design-review purposes only.</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  document.getElementById('yr').textContent=new Date().getFullYear();
+  var nav=document.getElementById('nav');
+  var onScroll=function(){nav.classList.toggle('scrolled',window.scrollY>12)};onScroll();window.addEventListener('scroll',onScroll,{passive:true});
+  var sheet=document.getElementById('msheet');
+  document.getElementById('burger').addEventListener('click',function(){sheet.classList.add('on')});
+  document.getElementById('mclose').addEventListener('click',function(){sheet.classList.remove('on')});
+  document.querySelectorAll('.mlink').forEach(function(a){a.addEventListener('click',function(){sheet.classList.remove('on')})});
+  var form=document.getElementById('bkform');
+  form.addEventListener('submit',function(e){e.preventDefault();if(!form.checkValidity()){form.reportValidity();return;}document.getElementById('formnote').classList.add('on');form.querySelector('button[type="submit"]').textContent='Message noted (preview)';document.getElementById('formnote').scrollIntoView({behavior:'smooth',block:'center'});});
+  var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}})},{threshold:.12,rootMargin:'0px 0px -50px'});
+  document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+})();
+</script>
+</body>
+</html>
